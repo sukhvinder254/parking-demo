@@ -13,8 +13,8 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <!-- QR Code Generator -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-    <link rel="stylesheet" href="/static/css/styles.css">
-    <link rel="stylesheet" href="/static/css/additions.css">
+    <link rel="stylesheet" href="/static/css/styles.css?v=20261204">
+    <link rel="stylesheet" href="/static/css/additions.css?v=20261204">
 </head>
 <body>
 
@@ -179,7 +179,7 @@
                         <button class="btn btn-secondary" style="padding:0.3rem 0.75rem; font-size:0.75rem;" onclick="loadDashboard()"><i class="fas fa-sync-alt"></i> Refresh</button>
                     </div>
                 </div>
-                <div class="table-responsive">
+                <div class="table-responsive" style="max-height: 320px; overflow-y: auto;">
                     <table>
                         <thead>
                             <tr>
@@ -214,7 +214,7 @@
                         <button class="btn btn-secondary" style="padding:0.3rem 0.75rem; font-size:0.75rem;" onclick="loadDashboard()"><i class="fas fa-sync-alt"></i> Refresh</button>
                     </div>
                 </div>
-                <div class="table-responsive">
+                <div class="table-responsive" style="max-height: 320px; overflow-y: auto;">
                     <table id="slotsLiveTable">
                         <thead>
                             <tr>
@@ -1240,6 +1240,6 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="/static/js/app.js"></script>
+    <script src="/static/js/app.js?v=20261204"></script>
 </body>
 </html>

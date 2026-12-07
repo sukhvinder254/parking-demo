@@ -164,6 +164,7 @@ async function loadParkingLotGrid() {
         currentSlots = await slotsRes.json();
 
         renderParkingLot(currentZones, currentSlots);
+        renderSlotsTable();
     } catch (err) {
         console.error('Error rendering grid:', err);
     }
@@ -1515,9 +1516,6 @@ function renderSlotsTable() {
     });
 }
 
-// Override loadDashboard to also refresh slots table
-const _origLoadDashboard = loadDashboard;
-
 // -----------------------------------------------------------------------
 // D. SECURITY COMMAND CENTER
 // -----------------------------------------------------------------------
@@ -1747,12 +1745,5 @@ async function qrLogExit() {
     } catch (e) {
         showToast(e.message || 'QR exit error', 'error');
     }
-}
-
-// Also refresh slots table when loadDashboard is done
-const _origLoadParkingLotGrid = loadParkingLotGrid;
-async function loadParkingLotGrid() {
-    await _origLoadParkingLotGrid.apply(this, arguments);
-    renderSlotsTable();
 }
 

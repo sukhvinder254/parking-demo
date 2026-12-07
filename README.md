@@ -72,6 +72,43 @@ This repository hosts the **complete, end-to-end full-stack web implementation**
 
 ---
 
+## 📸 Application Screenshots & Visual Walkthrough
+
+### 1. Role-Based Login Portal (User / Security / Admin)
+Separate portals for **Students/Employees/Residents**, **Security Staff**, and **System Administrators**, with 1-click demo account selection and role-gated dashboard access.
+
+![Role-Based Login Portal](docs/screenshots/01_login_portal.png)
+
+---
+
+### 2. Front-Page Live Dashboard & Reservations Schedule Table (Date & Time)
+Displays real-time slot availability, **Reserved & Scheduled Parking Slots** with full **Date, Start Time, End Time, Vehicle, and QR Permit**, plus the **Live Slot Status Table** across all 5 campus zones.
+
+![Live Dashboard and Reservations Table](docs/screenshots/03_live_dashboard_table.png)
+
+---
+
+### 3. Digital QR Code Permit (Reservations & Visitor Passes)
+Automatically generates a downloadable QR code (`PARK-RES-XXXX` for slot bookings and `VIS-PASS-XXXX` for visitor passes) for seamless gate entry and exit verification.
+
+![Digital QR Code Permit](docs/screenshots/02_qr_permit_modal.png)
+
+---
+
+### 4. Security Command Center & QR Code Verifier
+Centralized security console where **all reservations, gate entries/exits, visitor passes, and violations** stream in real time. Security staff can scan/verify any QR code (including visitor exit passes) and authorize entry or exit in one click.
+
+![Security Command Center and QR Verifier](docs/screenshots/04_security_command_center.png)
+
+---
+
+### 5. Admin Analytics & Reports
+Interactive **Chart.js** visualizations for zone utilization, hourly entry demand, average parking duration, and repeat violators.
+
+![Admin Analytics and Reports](docs/screenshots/05_admin_analytics.png)
+
+---
+
 ## 🚀 Quick Start Guide (Run in 1 Step)
 
 ### Option A: 1-Click Launch (Recommended)
